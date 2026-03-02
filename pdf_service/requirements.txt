@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-jose
+boto3
+reportlab
+httpx
+pydantic-settings
